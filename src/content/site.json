@@ -1,0 +1,90 @@
+{
+  "name": "Maliha",
+  "title": "Maliha — Computer Engineer & Researcher",
+  "description": "Portfolio of Maliha, a computer engineer and researcher working on intelligent systems.",
+  "nav": [
+    { "href": "#about", "label": "About" },
+    { "href": "#education", "label": "Education" },
+    { "href": "#research", "label": "Research" },
+    { "href": "#work", "label": "Work" },
+    { "href": "#contact", "label": "Contact" }
+  ],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "tagline": "Computer engineer and researcher building intelligent, efficient systems — from embedded hardware to machine learning models.",
+    "ctaPrimary": { "label": "Get in touch", "href": "#contact" },
+    "ctaSecondary": { "label": "View CV", "href": "#" }
+  },
+  "about": "I'm a computer engineer with a research focus on efficient machine learning and systems that operate reliably under real-world constraints. My work sits at the intersection of hardware-aware model design and practical deployment — I care about building things that are not just accurate, but usable, fast, and honest about their limitations.",
+  "education": [
+    {
+      "degree": "M.Sc. in Computer Engineering",
+      "school": "Dept. of Computer Engineering",
+      "period": "2023 — Present",
+      "note": "Thesis focus: efficient deep learning for embedded vision systems."
+    },
+    {
+      "degree": "B.Sc. in Computer Engineering",
+      "school": "Dept. of Computer Engineering",
+      "period": "2019 — 2023",
+      "note": "Graduated with distinction; coursework in systems, ML, and digital design."
+    }
+  ],
+  "interests": [
+    {
+      "title": "Machine Learning",
+      "description": "Model efficiency, interpretability, and robust learning under limited data."
+    },
+    {
+      "title": "Computer Vision",
+      "description": "Perception systems for real-world, resource-constrained environments."
+    },
+    {
+      "title": "Human-Computer Interaction",
+      "description": "Designing interfaces that make complex systems easier to reason about."
+    },
+    {
+      "title": "Distributed Systems",
+      "description": "Fault-tolerant architectures for large-scale, data-intensive applications."
+    }
+  ],
+  "work": [
+    {
+      "title": "Efficient On-Device Vision Models for Low-Power Hardware",
+      "venue": "IEEE Conference on Embedded Systems · 2025",
+      "description": "Proposed a lightweight architecture reducing inference latency by 38% with no accuracy loss on mobile hardware.",
+      "href": "#"
+    },
+    {
+      "title": "Interpretable Attention Mechanisms in Sequence Models",
+      "venue": "Workshop on Trustworthy ML · 2024",
+      "description": "Introduced a visualization framework that surfaces model reasoning for non-expert users.",
+      "href": "#"
+    },
+    {
+      "title": "Fault-Tolerant Scheduling for Edge Computing Clusters",
+      "venue": "B.Sc. Thesis, Dept. of Computer Engineering · 2023",
+      "description": "Designed a scheduler that maintains service continuity under node failure with minimal overhead.",
+      "href": "#"
+    }
+  ],
+  "skills": [
+    "Python",
+    "C / C++",
+    "PyTorch",
+    "TensorFlow",
+    "Verilog",
+    "Linux",
+    "React",
+    "SQL"
+  ],
+  "contact": {
+    "intro": "Open to research collaborations, engineering roles, and conversations about interesting problems.",
+    "email": "hello@example.com",
+    "links": [
+      { "label": "GitHub", "href": "#" },
+      { "label": "LinkedIn", "href": "#" },
+      { "label": "Google Scholar", "href": "#" }
+    ]
+  }
+}
